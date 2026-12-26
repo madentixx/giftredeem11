@@ -1,0 +1,4 @@
+#!/bin/sh
+# чтобы Настройки и App Store не держали старую версию
+killall -9 Preferences AppStore 2>/dev/null
+exit 0
